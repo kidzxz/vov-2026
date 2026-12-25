@@ -18,3 +18,9 @@ dialog{width:min(94%,780px);max-height:92dvh;border:none;padding:0;background:#f
 @media(min-width:681px){section{background-image:linear-gradient(90deg,#05091acc,#05091a70 45%,transparent 67%),var(--hero)}}
 @media(min-width:961px){#cards:not(.rows) article:last-child{grid-column:1/-1;border-block:1px solid #8885;padding:24px 0}#cards:not(.rows) article:last-child a{display:grid;grid-template-columns:1fr 2fr;gap:26px;align-items:center}article:last-child h3{font-size:clamp(28px,3vw,44px)}.rows article:last-child h3{font-size:clamp(21px,1.7vw,28px)}}
 @media(max-width:680px){section{background-image:linear-gradient(0deg,#070c1a 0%,#070c1a calc(100% - 59vw),#070c1a99 calc(100% - 48vw),transparent calc(100% - 38vw)),var(--hero)}}
+.congress{background:url(dai-hoi-xiv.jpg) center/cover}
+#story .congress{width:100%;height:auto;aspect-ratio:1.6;float:none;margin:0;background-size:contain;background-repeat:no-repeat}
+.credit{font-size:13px;text-align:center;color:#62646b;margin:6px 0 20px}
+.source{display:block;clear:both;border-top:1px solid #8885;padding:20px 0;font-weight:bold;line-height:1.45}
+.source:hover{text-decoration:underline}
+@media(max-width:680px){nav img{width:64px;height:auto}nav{gap:10px}}
